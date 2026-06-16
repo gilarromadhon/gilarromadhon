@@ -2,7 +2,7 @@
 <h3 align="center">A passionate frontend developer from Indonesia</h3>
 
 
-- 🌱 I’m currently learning more about **Front End Web Developer**
+- 🌱 I’m currently learning more about **AI Native Engineer**
 
 - 👨‍💻 All of my projects are available at [gilarromadhon.web.id](gilarromadhon.web.id)
 
