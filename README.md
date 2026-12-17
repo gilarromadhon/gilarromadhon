@@ -6,7 +6,7 @@
 
 - 👨‍💻 All of my projects are available at [gilarromadhon.web.id](gilarromadhon.web.id)
 
-- 💬 Ask me about **Web Development etc**
+- 💬 Ask me about **Web / Mobile Development etc**
 
 - 📫 How to reach me: Email - **gilarromadhon@gmail.com**
 
